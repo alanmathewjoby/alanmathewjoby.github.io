@@ -186,7 +186,7 @@ $("actions").innerHTML =
   `<a class="solid" href="${esc(PROFILE.resume)}" target="_blank" rel="noopener">Resume ↗</a>` +
   `<a href="mailto:${esc(PROFILE.email)}">${esc(PROFILE.email)}</a>`;
 
-$("timeline").innerHTML = ROADMAP.map(r => `
+$("timeline").innerHTML = ROADMAP.reverse().map(r => `
   <li class="item${r.now ? " now" : ""}">
     <div class="date">${esc(r.date)}</div>
     <div class="title">${esc(r.title)}</div>
