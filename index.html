@@ -133,22 +133,30 @@ const PROFILE = {
 
 /* Type these by hand whenever they change. */
 const STATS = {
-  cfRating: "000",     // current Codeforces rating
-  cfRank:   "newbie",  // rank title shown in brackets
-  solved:   "—",     // Codeforces problems solved
-  models:   "—"      // models trained (only count ones with a repo and eval)
+  cfRating: "800",     // current Codeforces rating
+  cfRank:   "",  // rank title shown in brackets
+  solved:   "5",     // Codeforces problems solved
+  models:   "0"      // models trained (only count ones with a repo and eval)
 };
 
 /* Newest at the top. Add an entry only when the work is done and the proof link works.
    proof: [ ["label", "url"], ... ]   Put  now: true  on the latest entry. */
 const ROADMAP = [
-  { date: "19 Dec 2026", title: "Day 0: started",
-    desc: "Implemented a vectorized neural network from scratch.",
+  { date: "Oct 2026", title: "Vectorized neural network from scratch",
+    desc: "Feedforward network in pure NumPy, trained on MNIST digit classification. Forward pass, backpropagation and mini-batch gradient descent all vectorized, with no deep-learning framework.",
     proof: [
       ["Code", "https://github.com/alanmathewjoby/NEURAL-NETWORK"],
       ["Write-up", "https://drive.google.com/file/d/1uD5Kud4jNb5RofupeU3rMbWmhk-WjrZe/view?usp=sharing"]
+    ],}
+  
+  { date: "Dec 2026", title: "Mintop: top-p and min-p sampling in NumPy",
+    desc: "Small, readable implementation of both truncation rules with temperature, tests, and a qualitative exploration on Qwen2.5-0.5B. Scope and limits are stated in the README.",
+    proof: [
+      ["Code", "https://github.com/alanmathewjoby/mintop"],
+      ["Write-up", ""]
     ],
     now: true }
+  
 ];
 /* ======================================================== */
 
